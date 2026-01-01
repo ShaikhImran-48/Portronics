@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <!-- Bootstrap 5.3.7 CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+     <!-- Bootstrap Icons -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+     <!-- jQuery 3.7.1 -->
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+          integrity="sha256-YpY8Y2oFhDkTkIxTD6p7ZRMvlZ8YzHuxX8z+LZ1HEa0=" crossorigin="anonymous"></script>
+
+     <!-- Bootstrap 5.3.7 Bundle JS (includes Popper) -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+          crossorigin="anonymous"></script>
+     <!-- Core icons -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+     <style>
+          body {
+               height: 3000px;
+          }
+
+          .sec1 {
+               height: 40px;
+               background: red;
+               color: white;
+               border: 1px solid red;
+               align-content: center;
+               font-size: 20px;
+          }
+
+          .sec2 {
+               height: 70px;
+               border: 1px solid;
+               background: black;
+               color: white;
+               display: flex;
+               align-items: center;
+               position: sticky;
+          }
+
+          #img1 {
+               margin-left: 100px;
+               height: 50px;
+               margin-top: 10px
+          }
+
+          .menu span {
+               padding-left: 40px;
+          }
+
+          .black1 {
+               color: grey;
+               font-size: 25px;
+               font-weight: bolder;
+               padding: 100px;
+          }
+
+          #picture:hover {
+               content: url(/img11);
+          }
+
+          #picture2:hover {
+               content: url(/img22);
+          }
+
+          #picture3:hover {
+               content: url(/img33);
+          }
+
+          #picture4:hover {
+               content: url(/img444);
+          }
+
+          #imgsp {
+               height: 300px;
+               width: 300px;
+               border: none;
+          }
+
+          strike {
+               color: grey;
+
+               font-size: 15px;
+          }
+
+          .off {
+               height: 40px;
+               width: 85px;
+               border: 1px solid red;
+               background: white;
+               border-radius: 20px;
+               align-content: center;
+               align-items: center;
+               justify-content: space-between;
+          }
+
+          .off1 {
+               height: 37px;
+               width: 81px;
+               color: white;
+               background: red;
+               border: 2px solid white;
+               border-radius: 20px;
+               align-content: center;
+               text-align: center;
+               margin-left: 1px;
+               font-weight: bold;
+          }
+
+          .cart {
+               height: 40px;
+               width: 250px;
+               color: white;
+               background: black;
+               margin-left: -9px;
+               border-radius: 10px;
+               font-weight: bold;
+               text-align: center;
+               align-content: center;
+          }
+
+          h6 {
+               font-weight: bold;
+          }
+
+          .bg-img {
+               background-image: url(img\ speaker);
+               height: 300px;
+               width: 300px;
+               background-size: cover;
+               background-position: center;
+               object-fit: cover;
+          }
+
+          .sec5 {
+               height: 750px;
+               width: 100px;
+               margin-left: 85px;
+          }
+
+          .sec7 {
+               margin-top: 350px;
+               margin-top: -5px;
+          }
+
+          .sec6 {
+               margin-top: -350px;
+          }
+
+          #redtag {
+               height: 30px;
+               width: 300px;
+               border: 1px solid red;
+               color: white;
+               border-radius: 15px;
+               background: rgb(219, 8, 8);
+               text-align: center;
+               margin-top: -30px;
+               margin-left: -5px;
+               font-size: 14px;
+          }
+
+          #hr {
+               color: rgb(209, 203, 203);
+          }
+
+          #p {
+               height: 50px;
+               width: 300px;
+               border: 1px solid;
+               text-align: center;
+               padding-top: 12px;
+               background: black;
+               color: white;
+               border-radius: 10px;
+               font-weight: bold;
+               margin-top: 10px;
+               margin-left: -5px;
+          }
+
+          #EMI {
+               color: blue;
+               font-size: 15px;
+          }
+
+          #of {
+               margin-left: 60px;
+               margin-top: 5px;
+          }
+
+          #cf {
+               margin-left: 80px;
+          }
+
+          #rs {
+               font-size: 15px;
+               margin-top: -100px;
+          }
+
+          #cb {
+               margin-top: -20px;
+          }
+
+          #cards {
+               margin-top: -60px;
+          }
+
+          #pop {
+               margin-left: -25px;
+               margin-top: -30px;
+          }
+
+          #cd {
+               margin-top: -50px;
+          }
+
+          #nl {
+               margin-left: -30px;
+          }
+
+          #au {
+               margin-top: -30px;
+               margin-left: -30px;
+          }
+
+          #bar {
+               margin-bottom: 70px;
+               justify-content: space-between;
+               color: grey;
+               font-weight: bold;
+               margin-top: -40px;
+               width: 1100px;
+               margin-left: 20px;
+          }
+
+          #tag {
+               padding: 100px;
+               margin-left: 500px;
+               margin-top: 20px;
+          }
+
+          #press {
+               margin-left: 75px;
+               font-size: 25px;
+          }
+
+          #h {
+               color: grey;
+               font-size: 20px;
+          }
+
+          #a1 {
+               height: 300px;
+               width: 300px;
+               margin-left: 200px;
+          }
+
+          #a2,
+          #a3 {
+               height: 300px;
+               width: 300px;
+          }
+
+          #a4 {
+
+               height: 300px;
+               width: 300px;
+               margin-left: 200px;
+          }
+
+          #a5,
+          #a6 {
+
+               height: 300px;
+               width: 300px;
+          }
+
+          #b1 {
+               margin-right: -200px;
+          }
+
+          .im {
+               height: 250px;
+               width: 150px;
+               display: flex;
+               gap: 10px;
+               margin-bottom: 40px;
+          }
+
+          #po1,
+          #po2,
+          #po3 {
+               border-radius: 10px;
+               margin-left: 10px;
+          }
+
+          #pos {
+               margin-top: -100px;
+          }
+
+          .foot {
+               height: 500px;
+               border: 1px solid;
+               margin-top: -10px;
+               background: rgb(36, 35, 35);
+               color: white;
+          }
+
+          #fp {
+               height: 50px;
+               width: 220px;
+          }
+
+          .fr {
+               color: red;
+               margin-left: 50px;
+               font-size: 22px;
+          }
+
+          .jc {
+               margin-top: 30px;
+          }
+
+          #email {
+               background: rgb(43, 42, 42);
+               color: white;
+               border: none;
+          }
+
+          .email {
+               height: 40px;
+               width: 300px;
+               border: 1px solid white;
+               background: rgb(44, 44, 44);
+               color: white;
+               margin-left: 50px;
+               margin-top: 20px;
+          }
+
+          #pf {
+               font-size: 15px;
+               color: grey;
+               margin-left: 50px;
+               width: 300px;
+          }
+
+          #a {
+               font-size: 22px;
+
+          }
+
+          #f2,
+          #f4 {
+               font-size: 20px;
+               margin-left: 70px;
+          }
+
+          #f3 {
+               margin-left: 90px;
+          }
+
+          #f5 {
+               margin-left: 80px;
+               font-size: 25px
+          }
+
+          .f6 {
+               margin-left: 80px;
+          }
+
+          #f9 {
+               font-size: 20px;
+               font-weight: bold;
+               color: red;
+          }
+
+          #f0 {
+               margin-left: 80px;
+               font-size: 20px;
+               color: red;
+          }
+
+          #f1 {
+               font-size: 20px;
+               margin-left: 80px;
+          }
+
+          #line1 {
+               margin-top: 350px;
+               margin-left: -800px;
+               font-size: 20px;
+          }
+
+          #line3 {
+               margin-left: -300px;
+          }
+
+          #line4 {
+               margin-left: -200px;
+          }
+
+          #page:hover {}
+     </style>
+</head>
+
+<body class=" container-fluid  w-100  ">
+     <div>
+          <div class="sec1 ">
+               <marquee behavior="scroll" direction="" scrollamount="10" start="0"><span>India's Favourite PowerBanks
+                         starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+                    <span style="margin-left: 200px;">India's Favourite PowerBanks starting from &#8377;749!</span>
+               </marquee>
+          </div>
+
+          <div class="sec2 w-100">
+               <img id="img1" src="/portronics_logo" alt="">
+               <div class="menu">
+                    <span id="page">Categories <i class="bi bi-chevron-down"></i></span>
+                    <span>New Arrivals</span>
+                    <span>Corporate Gifting</span>
+                    <span>Warranty Registration</span>
+                    <span>Support</span>
+               </div>
+
+               <div class="black1">
+                    <span><i class="bi bi-search"></i></span>
+                    <span><i class="bi bi-cart3"></i></span>
+                    <span><i class="bi bi-person"></i></span>
+               </div>
+          </div>
+
+          <div class="sec3">
+               <div id="banner" class="carousel slide" data-bs-ride="carousel" data-bs-pause="false">
+                    <div class="carousel-inner" id="imgg">
+                         <div class="carousel-item active" data-bs-interval="1000">
+                              <img src="/slide1" alt="" class="w-100 d-block">
+                         </div>
+                         <div class="carousel-item" data-bs-interval="2000">
+                              <img src="/slide2" alt="" class="w-100 d-block">
+                         </div>
+                         <div class="carousel-item" data-bs-interval="3000">
+                              <img src="/slide3" alt="" class="w-100 d-block">
+                         </div>
+                         <button class="carousel-control-prev" data-bs-target="#banner" data-bs-slide="prev">
+                              <span class="carousel-control-prev-icon"></span>
+                         </button>
+                         <button class="carousel-control-next" data-bs-target="#banner" data-bs-slide="next">
+                              <span class="carousel-control-next-icon"></span>
+
+                         </button>
+                    </div>
+               </div>
+          </div>
+
+
+          <h2 class=" sec4 p-5" id="pop">POPULAR CATEGORIES</h2>
+          <div class=" d-flex  gap-1 d-block img-fluid " id="cd">
+               <div class="card w-25 border-0">
+                    <div class="card-body">
+                         <img src="/img1.port" alt="" class="w-100 rounded-5" id="picture">
+                    </div>
+                    <div class="card-footer border-0">
+                         <div id="cf">
+                              <h5>Audio</h5>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25 border-0">
+                    <div class="card-body w-100">
+                         <img src="/img2" alt="" class="w-100 rounded-5" id="picture2">
+                    </div>
+                    <div class="card-footer border-0">
+                         <div id="cf">
+                              <h5>Mobile Accessories</h5>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25 border-0">
+                    <div class="card-body">
+                         <img src="/img3" alt="" class="w-100 rounded-5" id="picture3">
+                    </div>
+                    <div class="card-footer border-0">
+                         <div id="cf">
+                              <h5>Car Accessories</h5>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25 border-0">
+                    <div class="card-body">
+                         <img src="/img4" alt="" class="w-100 rounded-5" id="picture4">
+                    </div>
+                    <div class="card-footer border-0">
+                         <div id="cf">
+                              <h5>Computer Accessories</h5>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <div class="sec5  mt-4 ">
+               <img class=" h-50 rounded-2" src="/add" alt="">
+          </div>
+
+          <!-- aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+          <h2 class="sec6 p-5" id="nl">NEW LAUNCHES</h2>
+          <div class="p-3 d-flex gap-1 img-fluid "  id="cards">
+               <div class="card w-25">
+                    <div class="card-body">
+                         <img src="/n1" alt="" class="w-100 img-fluid" alt="Responsive-image">
+                         <hr id="hr">
+                         <div id="redtag">
+                              <span>3 in 1 Wireless Charger</span>
+                         </div>
+                    </div>
+                    <div class="card-footer">
+                         <span> <b>MOVO</b></span><br>
+                         <span>15W Wireless Charger | 5W Bluetooth</span><br>
+                         <span class="d-flex "><b style="font-size: 30px;">&#8377;4,099</b>&nbsp; <strike
+                                   style="margin-top: 13px;">&#8377;4,999</strike>
+                              <div id="of">
+                                   <div class="of">
+                                        <div class="off">
+                                             <div class="off1">
+                                                  <span>58% Off</span>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </div>
+                         </span>
+                         <br>
+                         <div id="cb">
+                              <span id="rs">or Rs.1366/Month <span id="EMI">Buy on EMI ></span>
+                              </span>
+                              <br>
+                              <p id="p">ADD TO CART</p>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25">
+                    <div class="card-body">
+                         <img src="/n2" alt="" class="w-100">
+                         <hr id="hr">
+                         <div id="redtag">
+                              <span>2-in-1 Laptop & Mobile Stand</span>
+                         </div>
+                    </div>
+                    <div class="card-footer">
+                         <span> <b>MY BUDDY K9 PRO</b></span><br>
+                         <span>Height & Angle Adjustable | compatible </span><br>
+                         <span class="d-flex "><b style="font-size: 30px;">&#8377;1,149</b>&nbsp; <strike
+                                   style="margin-top: 13px;">&#8377;3,499</strike>
+                              <div id="of">
+                                   <div class="of">
+                                        <div class="off">
+                                             <div class="off1">
+                                                  <span>67% Off</span>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </div>
+                         </span>
+                         <br>
+                         <div id="cb">
+                              <span id="rs">or Rs.383/Month <span id="EMI">Buy on EMI ></span>
+                              </span>
+                              <br>
+                              <p id="p">ADD TO CART</p>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25">
+                    <div class="card-body">
+                         <img src="/n3" alt="" class="w-100">
+                         <hr id="hr">
+                         <div id="redtag">
+                              <span>Smartphone & Tablet Holder</span>
+                         </div>
+                    </div>
+                    <div class="card-footer">
+                         <span> <b>BUBBLE 3.0</b></span><br>
+                         <span>3 x Bluetooth Connectivity | Dual Height</span><br>
+                         <span class="d-flex "><b style="font-size: 30px;">&#8377;999</b>&nbsp; <strike
+                                   style="margin-top: 13px;">&#8377;2,999</strike>
+                              <div id="of">
+                                   <div class="of">
+                                        <div class="off">
+                                             <div class="off1">
+                                                  <span>67% Off</span>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </div>
+                         </span>
+                         <br>
+                         <div id="cb">
+                              <span id="rs">or Rs.333/Month <span id="EMI">Buy on EMI ></span>
+                              </span>
+                              <br>
+                              <p id="p">ADD TO CART</p>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25">
+                    <div class="card-body">
+                         <img src="/n4" alt="" class="w-100">
+                         <hr id="hr">
+                         <div id="redtag">
+                              <span>Desktop & Hanging Fan</span>
+                         </div>
+                    </div>
+                    <div class="card-footer">
+                         <span> <b>Chill ON </b></span><br>
+                         <span>Type-C powered| 3 Speed Modes</span><br>
+                         <span class="d-flex "><b style="font-size: 30px;">&#8377;699</b>&nbsp; <strike
+                                   style="margin-top: 13px;">&#8377;1,499</strike>
+                              <div id="of">
+                                   <div class="of">
+                                        <div class="off">
+                                             <div class="off1">
+                                                  <span>53% Off</span>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </div>
+                         </span>
+                         <br>
+                         <div id="cb">
+                              <span id="rs">or Rs.233/Month <span id="EMI">Buy on EMI ></span>
+                              </span>
+                              <br>
+                              <p id="p">ADD TO CART</p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <!-- aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+          <div class="sec7 d-flex gap-1 p-3">
+               <div class="card w-25 rounded-2 ">
+                    <div class="card-body p-0">
+                         <video autoplay muted loop controls src="/vid1" class="w-100 rounded-2">
+                              <source src="/vid1" type="video/mp4">
+                         </video>
+                    </div>
+                    <div class="card-footer">
+                         <h6>My Buddy A1</h6>
+                         <div class="d-flex justify-content-between">
+                              <h3>&#8377;549 <strike>&#8377;1,299</strike></h3>
+                              <div class="of">
+                                   <div class="off">
+                                        <div class="off1">
+                                             <span>58% Off</span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                         <div class="cart mt-2 mb-1">
+                              <span>ADD TO CART</span>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25  ">
+                    <div class="card-body p-0">
+                         <video autoplay muted loop controls src="/vid2" class="w-100 rounded-2">
+                              <source src="/vid2" type="video/mp4">
+                         </video>
+                    </div>
+                    <div class="card-footer">
+                         <h6>Bubble 3.0</h6>
+                         <div class="d-flex justify-content-between">
+                              <h3>&#8377;999 <strike>&#8377;2,999</strike></h3>
+                              <div class="of">
+                                   <div class="off">
+                                        <div class="off1">
+                                             <span>67% Off</span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                         <div class="cart mt-2 mb-1">
+                              <span>ADD TO CART</span>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25  ">
+                    <div class="card-body p-0">
+                         <video autoplay muted loop controls src="/vid3" class="w-100 rounded-2">
+                              <source src="/vid3" type="video/mp4">
+                         </video>
+                    </div>
+                    <div class="card-footer">
+                         <h6>Eco Glow 2</h6>
+                         <div class="d-flex justify-content-between">
+                              <h3>&#8377;499 <strike>&#8377;1,299</strike></h3>
+                              <div class="of">
+                                   <div class="off">
+                                        <div class="off1">
+                                             <span>62% Off</span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                         <div class="cart mt-2 mb-1">
+                              <span>ADD TO CART</span>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25  ">
+                    <div class="card-body p-0">
+                         <video autoplay muted loop controls src="/vid4" class="w-100 rounded-2">
+                              <source src="/vid4" type="video/mp4">
+                         </video>
+                    </div>
+                    <div class="card-footer">
+                         <h6>Any Meal</h6>
+                         <div class="d-flex justify-content-between">
+                              <h3>&#8377;1,999 <strike>&#8377;3,999</strike></h3>
+                              <div class="of">
+                                   <div class="off">
+                                        <div class="off1">
+                                             <span>50% Off</span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                         <div class="cart mt-2 mb-1">
+                              <span>ADD TO CART</span>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="card w-25  ">
+                    <div class="card-body p-0">
+                         <video autoplay muted loop controls src="/vid5" class="w-100">
+                              <source src="/vid5" type="video/mp4">
+                         </video>
+                    </div>
+                    <div class="card-footer">
+                         <h6>Cool Cube Mini</h6>
+                         <div class="d-flex justify-content-between">
+                              <h3>&#8377;849 <strike>&#8377;1,999</strike></h3>
+                              <div class="of">
+                                   <div class="off">
+                                        <div class="off1">
+                                             <span>58% Off</span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                         <div class="cart mt-2 mb-1 ">
+                              <span>ADD TO CART</span>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <!-- newwww -->
+
+          <div>
+               <h2 class="sec6 p-5 " id="au">Audio</h2>
+               <div class="d-flex" id="bar">
+                    <span>All</span>
+                    <span>SoundBars</span>
+                    <span>Party Speakers</span>
+                    <span>Wireless Earbuds</span>
+                    <span>Neckbands</span>
+                    <span>Wireless Headphones</span>
+                    <span>Wired Earphones</span>
+               </div>
+
+               <div class="p-3 d-flex gap-1 " id="cards">
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/im1" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>25W Bluetooth Speaker</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>RUMBLE</b></span><br>
+                              <span>Wired Karaoke Mic | Upto 5 Hours</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,849</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;2,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>38% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.616/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/im2" alt="" class="w-100">
+
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Dual Wireless Karaoke Mic</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>APOLLO 20</b></span><br>
+                              <span>25W Bluetooth Speaker | Dual passive</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;2,549</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;3,499</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>27% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.850/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/im3" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>250W Soundbar</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>SOUND SLICK</b></span><br>
+                              <span>Deep Bass Subwoofer | Touch Control</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;7,999</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;8,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>11% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.2,666/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/im4" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Long Stem Earbuds</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>CONCH KAPPA C</b></span><br>
+                              <span>Type C Earphone | 14.2mm Dynamic </span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;375</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;799</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>53% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.125/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <div>
+               <h2 class="sec6 p-5 " id="au">COMPUTER ACCESSORIES</h2>
+               <div class="d-flex" id="bar">
+                    <span>All</span>
+                    <span>Keybards & Mouse Combo</span>
+                    <span>USB HUB</span>
+                    <span>Projectors</span>
+                    <span>Wireless Mouse</span>
+                    <span>Wireless Keyboard</span>
+                    <span>Wired Keyboard</span>
+                    <span>Wired Mouse</span>
+               </div>
+
+               <div class="p-3 d-flex gap-1 " id="cards">
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p1" alt="" class="w-100">
+
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Wired Gaming Mouse</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>VADER 2.0</b></span><br>
+                              <span>Audiustable DPI | Upto 7200 | 7</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;649</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;1,499</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>57% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.216/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p2" alt="" class="w-100">
+
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>4000 Lumens</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>BEEM 540</b></span><br>
+                              <span>720p Native| 4000 Lumens</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;9,499</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;22,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>59% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.3166/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p3" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Rechargeable built-in battery</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>TOAD ERGO 3</b></span><br>
+                              <span>2.4 GHz Wireless| 2 X Bluetooth 5.3</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,149</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;2,499</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>54% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.383/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p4 " alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Type-C Male to PD 100W & Ethernet Hu</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>MPORT 30M</b></span><br>
+                              <span>10/1000 Mbps Ethernet Port | Type-C </span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,049</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;1,299</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>19% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.350/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <!-- car -->
+
+          <div>
+               <h2 class="sec6 p-5 " id="au">CAR ACCESSORIES</h2>
+               <div class="d-flex" id="bar">
+                    <span>All</span>
+                    <span>Car Charger</span>
+                    <span>Car Bluetooth</span>
+                    <span>Tyre Inflator</span>
+                    <span>Car Mobile Holder</span>
+                    <span>Bike Mobile Holder</span>
+                    <span>Vaccum Cleaner</span>
+                    <span>Car Wreless Charging</span>
+               </div>
+
+               <div class="p-3 d-flex gap-1 " id="cards">
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p11" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>In-Built Hanging Support</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>VAYU 8.0</b></span><br>
+                              <span>Pre-set Inflation Modes | Built-In </span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,649</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;4,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>67% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.550/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p22" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>15W Wireless Charger </span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>CHARGE CLAMP</b></span><br>
+                              <span>Type-C| 360 Rotation</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,299</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;2,499</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>48% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.433/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+
+                    </div>
+
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p33" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Retractable Cable</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>CAR POWER FLEXO</b></span><br>
+                              <span>60W Total Output| 18W USB Type-A</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,149</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;2,499</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>54% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.383/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/p44 " alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Corded & Cordless</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>MOPCOP 4</b></span><br>
+                              <span>18.000 Pa Suction| Washable HEPA |</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;2,749</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;4,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>45% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.916/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <!-- Mobile Accessories -->
+
+          <div>
+               <h2 class="sec6 p-5 " id="au">MOBILE ACCESSORIES</h2>
+               <div class="d-flex" id="bar">
+                    <span>All</span>
+                    <span>PowerBanks</span>
+                    <span>Wireless charger</span>
+                    <span>Mobile Holder</span>
+                    <span>Chargers</span>
+                    <span>Gadget Cleaner</span>
+                    <span>cables</span>
+                    <span>Phone Wallets</span>
+               </div>
+
+               <div class="p-3 d-flex gap-1 " id="cards">
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/i1" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>3 in 1 Wireless charger</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>CHARGEMATE TRIO</b></span><br>
+                              <span>15W Wireless Output | Multifunctional </span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,399</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;1,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>30% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.466/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/i2" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>3 in 1 Wireless Charger </span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>MOVO</b></span><br>
+                              <span>15W Wireless Charger|5W Bluetooth</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;4,099</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;4,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>18% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.1366/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/i3" alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>Wireless Charging With Lamp</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>TRICHARGE</b></span><br>
+                              <span>15W Wireless Charging| LED Lamp</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,999</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;2,999</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>33% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.666/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="card w-25">
+                         <div class="card-body">
+                              <img src="/i4 " alt="" class="w-100">
+                              <hr id="hr">
+                              <div id="redtag">
+                                   <span>100W 6A 1.5M Cable</span>
+                              </div>
+                         </div>
+                         <div class="card-footer">
+                              <span> <b>KONNECT Y - USB T..</b></span><br>
+                              <span>Type-C| 360 Rotation |</span><br>
+                              <span class="d-flex "><b style="font-size: 30px;">&#8377;1,299</b>&nbsp; <strike
+                                        style="margin-top: 13px;">&#8377;2,499</strike>
+                                   <div id="of">
+                                        <div class="of">
+                                             <div class="off">
+                                                  <div class="off1">
+                                                       <span>48% Off</span>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                              </span>
+                              <br>
+                              <div id="cb">
+                                   <span id="rs">or Rs.433/Month <span id="EMI">Buy on EMI ></span>
+                                   </span>
+                                   <br>
+                                   <p id="p">ADD TO CART</p>
+                              </div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <div class="p-5 d-grid " id="tag">
+               <span id="press"><b>IN THE PRESS</b></span>
+               <span id="h">Places where we have been featured</span>
+          </div>
+     </div>
+
+     <div class="log">
+          <div id="logo">
+               <div class="d-flex m-5 gap-lg-5" id="b1">
+                    <span id="a1"><img src="/t1" alt=""></span>
+                    <span id="a2"><img src="/t2" alt=""></span>
+                    <span id="a3"><img src="/t3" alt=""></span>
+               </div>
+
+               <div class="d-flex m-5 gap-lg-5">
+                    <span id="a4"><img src="/t4" alt=""></span>
+                    <span id="a5"><img src="/t5" alt=""></span>
+                    <span id="a6"><img src="/t6" alt=""></span>
+               </div>
+          </div>
+     </div>
+
+     <div>
+          <h2 class="p-3" style="margin-bottom: 10px;" id="pos">BLOG POSTS </h2>
+          <div class=" d-flex gap-2 " id="post">
+               <div class="im">
+                    <img id="po1" src="/post1" alt="">
+                    <img id="po2" src="/post2" alt="">
+                    <img id="po3" src="post3" alt="">
+               </div>
+          </div>
+     </div>
+     <div class="last">
+          <div class="foot d-flex " style="height: 500px;">
+               <div>
+                    <div><img id="fp" class="ms-lg-5 mt-5" src="oo" alt=""></div>
+                    <div class="jc"><span class="fr">Join The Club</span></div>
+                    <div class="email d-flex justify-content-between align-items-center ">
+                         <input placeholder=" &nbsp;&nbsp;Email" type="text" id="email">
+                         <span><i class="bi bi-arrow-right-circle-fill"></i></span>&nbsp;
+                    </div>
+                    <div id="pf">Subscribe today to hear about our newest <br>offers, new products, collaborations,<br>
+                         everything
+                         Portronics - Directly to your inbox.
+                    </div>
+               </div>
+
+               <div class="mt-5 " id="f2">
+                    <span id="a"><b>Become Partner</b></span>
+                    <br><br>
+                    <span>Corporate gifting</span><br>
+                    <span>Become a Partner</span>
+               </div>
+
+               <div class="mt-5 " id="f3">
+                    <span id="a"><b>About Us</b></span>
+                    <br><br>
+                    <span>About us</span><br>
+                    <span>Career</span><br>
+                    <span>Blog</span><br>
+                    <span>Warranty Policy</span><br>
+                    <span>CSR Policy</span><br>
+                    <span>Privacy Policy</span><br>
+                    <span>Terms And Conditions</span><br>
+                    <span>E-Waste Management</span>
+               </div>
+
+               <div class="mt-5 " id="f4">
+                    <span id="a"><b>Help Desk</b></span>
+                    <br><br>
+                    <span>Support</span><br>
+                    <span>Track your Order</span><br>
+                    <span>Warranty Registration</span><br>
+               </div>
+
+               <div class="mt-5 ">
+                    <span id="f0"><b>Follow us</b></span>
+                    <br><br>
+                    <div class="f6">
+                         <div>
+                              <img src="facebook_logo" alt="">
+                              <img src="x_logo" alt="">
+                              <img src="lnkdin_logo" alt="">
+                              <img src="youtube_logo" alt="">
+                              <img src="insta_logo" alt="">
+                         </div><br>
+                         <span id="f9">Contact Us </span>
+                    </div><br>
+                    <div id="f1">help@portronics.com <br>
+                         +91 9555-245-245</div>
+
+               </div>
+               <div id="line1"><span style="margin-left: -100px;">©️ 2025 Portronics Digital Private Limited. All Rights
+                         Reserved.</span> <br>
+                    <span id="line2">CIN - U74140DL2010PTC203767</span><br>
+                    <span id="line3">For Queries Contact us: Legal, Portronics Digital Private Limited, Vegas Business
+                         Tower, Unit No. - 1082 to 1088,</span><br>
+                    <span id="line4">Floor 10, Plot. - 6, Sector 14 Dwarka, Dwarka, New Delhi, Delhi 110075,
+                         India</span>
+               </div>
+          </div>
+     </div>
+</body>
+</html>
